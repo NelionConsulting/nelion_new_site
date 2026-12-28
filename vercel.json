@@ -1,1 +1,16 @@
-{"cleanUrls":true,"trailingSlash":false}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/celestia",
+      "destination": "/agents",
+      "permanent": true
+    },
+    {
+      "source": "/devis",
+      "destination": "/contact",
+      "permanent": true
+    }
+  ]
+}

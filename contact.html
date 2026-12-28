@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact et rendez-vous | Nelion</title>
+<meta name="description" content="Réservez 30 minutes gratuites, faites l&#x27;autodiagnostic IA ou envoyez-moi un message.">
+<link rel="canonical" href="https://nelion.fr/contact">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Nelion">
+<meta property="og:title" content="Contact et rendez-vous | Nelion">
+<meta property="og:description" content="Réservez 30 minutes gratuites, faites l&#x27;autodiagnostic IA ou envoyez-moi un message.">
+<meta property="og:url" content="https://nelion.fr/contact">
+<meta property="og:image" content="https://nelion.fr/images/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1230">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="wrap header">
+<button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<a class="logo" href="index.html" aria-label="Nelion, accueil"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="15" ry="6" fill="none" stroke="#9B7BFF" stroke-width="2" transform="rotate(-24 16 16)"/><circle cx="16" cy="16" r="8" fill="#FF8F3A"/></svg><span>NELION<span class="dot">.</span></span></a>
+<nav class="nav" id="menu" aria-label="Menu principal"><a class="nav-home" href="index.html">Accueil</a><a href="formations.html">Formations</a><a href="agents.html">Agents IA</a><a href="a-propos.html">À propos</a><a href="contact.html" aria-current="page">Contact</a></nav>
+<a class="btn btn-small" href="https://calendar.app.google/qJgQBmckqDntHh7GA" target="_blank" rel="noopener">Réserver un RDV<span class="long"> découverte</span></a>
+</header>
+<main id="contenu">
+<section class="page-hero">
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap page-top">
+<p class="eyebrow mb24">Contact</p>
+<h1 class="t60">Parlons de votre entreprise.</h1>
+<p class="lead">La façon la plus simple : un rendez-vous de 30 minutes. Je regarde votre activité et je vous dis honnêtement si l'IA vous fera gagner du temps.</p>
+</div>
+</section>
+<section class="wrap sec-s">
+<div class="contact">
+<div class="contact-col">
+<div id="rdv" class="card"><div class="eyebrow">Rendez-vous découverte</div><h2 class="t28">30 minutes, gratuites</h2><p class="txt">Un échange pour comprendre où votre équipe perd du temps.</p><a class="btn start" href="https://calendar.app.google/qJgQBmckqDntHh7GA" target="_blank" rel="noopener">Réserver un créneau</a><a class="link" href="https://calendar.app.google/r6QuokcokfMS6f336" target="_blank" rel="noopener">Rendez-vous découverte formation →</a></div>
+<div id="diagnostic" class="card"><div class="eyebrow">Autodiagnostic</div><h2 class="t28">10 minutes, gratuites</h2><p class="txt">Estimez les heures récupérables chaque semaine dans votre entreprise.</p><a class="link" href="https://diagnostic-ia-three.vercel.app/?src=site-nelion-diagnostic" target="_blank" rel="noopener">Faire l'autodiagnostic →</a></div>
+<div class="card card-tight"><div class="eyebrow">Coordonnées</div><div class="who">Maxime Strauss, Nelion Consulting SAS</div><div class="txt">Horbourg-Wihr, Alsace</div><div class="txt">Sur site en présentiel, ou à distance</div><div class="coords"><a href="tel:+33638397886">+33 6 38 39 78 86</a></div></div>
+</div>
+<form id="contact-form" class="card contact-form" action="https://n8n.nelion.fr/webhook/nelion-contact" method="post" aria-label="Formulaire de contact">
+<div class="eyebrow">M'écrire</div>
+<h2 class="t28">Un message</h2>
+<div class="field"><label for="nom">Votre nom</label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+<div class="field"><label for="email">Votre e-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="entreprise">Votre entreprise (facultatif)</label><input id="entreprise" name="entreprise" type="text" autocomplete="organization"></div>
+<div class="field"><label for="message">Votre message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+<p class="form-note">Vos données servent uniquement à répondre à votre message. <a href="politique-confidentialite.html">Politique de confidentialité</a></p>
+<button type="submit" class="btn start">Envoyer</button>
+<div class="trap" aria-hidden="true"><label>Ne pas remplir <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+<div id="form-status" class="form-status" role="status"></div>
+</form>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap footer-in">
+<div class="logo-foot">NELION<span class="dot">.</span></div>
+<div>Nelion Consulting SAS · Horbourg-Wihr, Alsace</div>
+<div><a href="mentions-legales.html">Mentions légales</a> · <a href="politique-confidentialite.html">Politique de confidentialité</a></div>
+</div>
+</footer>
+<script src="js/site.js" defer></script>
+</body>
+</html>
